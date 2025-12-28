@@ -1,0 +1,33 @@
+{
+  "name": "flowcart-web-admin",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "@microsoft/signalr": "^8.0.17",
+    "@tanstack/react-query": "5.51.11",
+    "axios": "1.7.2",
+    "chart.js": "^4.5.0",
+    "clsx": "2.1.1",
+    "lucide-react": "^0.542.0",
+    "next": "14.2.5",
+    "react": "18.2.0",
+    "react-chartjs-2": "^5.3.0",
+    "react-dom": "18.2.0",
+    "react-hook-form": "7.51.5",
+    "zod": "3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "20.14.9",
+    "@types/react": "18.2.66",
+    "@types/react-dom": "18.2.22",
+    "autoprefixer": "10.4.19",
+    "postcss": "8.4.41",
+    "tailwindcss": "3.4.9",
+    "typescript": "5.5.4"
+  }
+}
