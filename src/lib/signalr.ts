@@ -23,7 +23,7 @@ class SignalRService {
 	}
 
 	private initializeConnection() {
-		const baseUrl = process.env.NEXT_PUBLIC_API_BASE_URL || 'http://20.42.90.94/flowcartapi';
+		const baseUrl = process.env.NEXT_PUBLIC_API_BASE_URL || 'https://flowcartapi.azurewebsites.net';
 		
 		// Get authentication token
 		const token = typeof window !== 'undefined' ? localStorage.getItem('fc_token') : null;

@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const api = axios.create({
-	baseURL: process.env.NEXT_PUBLIC_API_BASE_URL || 'http://20.42.90.94/flowcartapi',
+	baseURL: process.env.NEXT_PUBLIC_API_BASE_URL || 'https://flowcartapi.azurewebsites.net/api',
 	timeout: 30000, // 30 seconds timeout
 	headers: {
 		'Content-Type': 'application/json',
